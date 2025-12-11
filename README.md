@@ -97,33 +97,39 @@ Création d’un validateur flexible avec des lambdas.
 Fichier : TraitementAsynchrone.java
 
 Utilisation de CompletableFuture et lambdas pour exécuter des tâches asynchrones.
+<img width="592" height="151" alt="image" src="https://github.com/user-attachments/assets/288c465e-fbd2-46b1-b4cc-96ea9cdda459" />
 
 ### 12. Interface TriFunction
 
 Fichier : TriFunctionDemo.java
 
 Interface fonctionnelle à trois paramètres avec méthode andThen.
+<img width="613" height="135" alt="image" src="https://github.com/user-attachments/assets/d8f030a6-b01f-4ac9-96c7-b43b8d152b6e" />
 
 ### 13. Compteur de TODO
 
 Fichier : CompteurTODO.java
 
 Analyse des fichiers .java avec Stream pour compter les TODO.
+<img width="606" height="152" alt="image" src="https://github.com/user-attachments/assets/264c4427-dbbc-46b5-b23b-cf98a92b6a9c" />
 
 ### 14. Comparateur composé
 
 Fichier : ComparateurCompose.java
 
 Tri complexe de listes avec Comparator.comparing() et thenComparing().
+<img width="575" height="139" alt="image" src="https://github.com/user-attachments/assets/f5a8d010-104e-4751-a7db-b354cf67506d" />
 
 ### 15. Factorielle avec IntStream
 
 Fichier : FactorielleStream.java
 
 Conversion d’un algorithme impératif en version fonctionnelle.
+<img width="608" height="154" alt="image" src="https://github.com/user-attachments/assets/6f68e389-12b3-4a94-96c9-cbaecb5cb398" />
 
 ### 16. Memoizer générique
 
 Fichier : Memoizer.java
 
 Mise en cache des résultats de fonctions coûteuses (exemple Fibonacci).
+<img width="600" height="168" alt="image" src="https://github.com/user-attachments/assets/0c1bfb16-24fa-43a7-b18c-b9ab2ada580d" />
